@@ -1,0 +1,5 @@
+secret.key
+users.db
+.env
+generate_key.py
+__pycache__/
